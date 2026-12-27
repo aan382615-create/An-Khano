@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09090d">
+<title>AN KHANO ESPORTS | Free Fire Tournaments</title>
+<style>
+:root{--red:#ff3038;--gold:#ffc247;--bg:#09090d;--panel:#15151d;--muted:#b8bac4}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#fff;font-family:Arial,sans-serif}a{color:inherit;text-decoration:none}
+.wrap{width:min(1100px,92%);margin:auto}header{position:sticky;top:0;z-index:5;background:#09090df2;border-bottom:1px solid #ffffff18}
+nav{height:68px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:22px;font-weight:1000;letter-spacing:1.5px}.logo b{color:var(--red)}
+.navlinks{display:flex;gap:22px;font-size:13px;color:#ddd}.navlinks a:hover{color:var(--red)}.menu{display:none;background:none;color:white;border:1px solid #555;padding:8px;border-radius:6px}
+.hero{padding:85px 0 75px;background:radial-gradient(ellipse at 78% 40%,#a3122055,transparent 40%),linear-gradient(110deg,#09090d,#1b090e);border-bottom:1px solid #ffffff12}
+.kicker{color:var(--gold);font-size:12px;font-weight:bold;letter-spacing:4px}.hero h1{font-size:clamp(45px,9vw,88px);line-height:.95;margin:18px 0;letter-spacing:-3px}.hero h1 span{color:var(--red)}.hero p{max-width:600px;color:#d0d0d6;line-height:1.7;font-size:16px}
+.btn{display:inline-block;background:var(--red);color:#fff;padding:13px 20px;border:0;border-radius:7px;font-weight:bold;cursor:pointer;margin:8px 8px 0 0}.btn.outline{background:transparent;border:1px solid #777}
+section{padding:65px 0}.heading{text-align:center;margin-bottom:30px}.heading small{color:var(--gold);letter-spacing:3px;font-weight:bold}.heading h2{font-size:32px;margin:10px 0}.heading p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#191922,#111117);border:1px solid #ffffff16;border-radius:13px;padding:22px}.card .ico{font-size:28px}.card h3{margin:12px 0 8px}.card p{color:var(--muted);line-height:1.55;font-size:14px}.tag{display:inline-block;color:var(--gold);font-size:11px;border:1px solid #ffc24755;padding:5px 8px;border-radius:20px}
+.notice{border:1px solid #ff303855;background:#211015;padding:16px;border-radius:10px;color:#e5d6d8;line-height:1.55;margin:20px 0}
+.match-list{display:grid;gap:12px}.match{display:flex;align-items:center;justify-content:space-between;gap:15px;background:var(--panel);border:1px solid #ffffff16;padding:18px;border-radius:10px}.match p{color:var(--muted);margin:6px 0 0;font-size:13px}.match strong{display:block}
+form{max-width:650px;margin:auto;background:var(--panel);padding:25px;border:1px solid #ffffff1c;border-radius:14px}
+label{display:block;font-size:13px;font-weight:bold;margin:14px 0 7px}input,select,textarea{width:100%;padding:13px;background:#09090f;color:white;border:1px solid #444653;border-radius:7px;font-size:15px}input:focus,select:focus{outline:1px solid var(--red)}
+form button{width:100%;margin-top:20px;font-size:15px}#result{display:none;background:#14251a;border:1px solid #387a4a;color:#d9ffe2;padding:13px;border-radius:8px;margin-top:15px;line-height:1.5}
+footer{text-align:center;color:#9698a2;border-top:1px solid #ffffff18;padding:25px;font-size:12px}
+@media(max-width:700px){.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:#111;padding:20px;flex-direction:column}.navlinks.show{display:flex}.menu{display:block}.cards{grid-template-columns:1fr}.match{align-items:flex-start;flex-direction:column}.hero{padding:65px 0}}
+</style></head>
+<body>
+<header><div class="wrap"><nav><a class="logo" href="#home">AN <b>KHANO</b></a><button class="menu" onclick="document.querySelector('.navlinks').classList.toggle('show')">MENU</button><div class="navlinks"><a href="#home">HOME</a><a href="#matches">MATCHES</a><a href="#register">REGISTER</a><a href="#rules">RULES</a></div></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="kicker">FREE FIRE COMMUNITY • TOURNAMENTS</div><h1>AN KHANO<br><span>ESPORTS</span></h1><p>Join the battlefield! Explore upcoming Free Fire custom-room tournaments, choose your match type and register your squad. Play fair, show your skills and enjoy the competition.</p><a class="btn" href="#register">REGISTER FOR MATCH</a><a class="btn outline" href="#matches">VIEW MATCHES</a></div></section>
+<section><div class="wrap"><div class="heading"><small>CHOOSE YOUR BATTLE</small><h2>TOURNAMENT MODES</h2><p>Pick the match format you want to play.</p></div><div class="cards">
+<div class="card"><div class="ico">🎯</div><span class="tag">1 PLAYER</span><h3>SOLO MATCH</h3><p>Every player fights for their own victory.</p></div>
+<div class="card"><div class="ico">⚔️</div><span class="tag">2 PLAYERS</span><h3>DUO MATCH</h3><p>Team up with one partner and compete together.</p></div>
+<div class="card"><div class="ico">🔥</div><span class="tag">4 PLAYERS</span><h3>SQUAD MATCH</h3><p>Build your squad and take on other teams.</p></div>
+</div></div></section>
+<section id="matches"><div class="wrap"><div class="heading"><small>UPCOMING BATTLES</small><h2>MATCH SCHEDULE</h2><p>Official room details will be shared by the organizer.</p></div>
+<div class="notice"><b>Match status:</b> Tournament dates, timings, room IDs and passwords have not been announced yet. Check with AN KHANO before joining any match.</div>
+<div class="match-list"><div class="match"><div><strong>SOLO CUSTOM ROOM</strong><p>Date: To be announced • Time: To be announced</p></div><span class="tag">COMING SOON</span></div>
+<div class="match"><div><strong>DUO CUSTOM ROOM</strong><p>Date: To be announced • Time: To be announced</p></div><span class="tag">COMING SOON</span></div>
+<div class="match"><div><strong>SQUAD CUSTOM ROOM</strong><p>Date: To be announced • Time: To be announced</p></div><span class="tag">COMING SOON</span></div></div>
+</div></section>
+<section id="register"><div class="wrap"><div class="heading"><small>JOIN THE TOURNAMENT</small><h2>PLAYER REGISTRATION</h2><p>Fill in your game details below.</p></div>
+<div class="notice">This is a website preview form. It does not send or save registrations online yet. Connect a form service or secure database before accepting real entries. Do not enter passwords, phone numbers or private information.</div>
+<form id="regForm">
+<label for="nickname">Free Fire nickname</label><input id="nickname" maxlength="24" required placeholder="Enter your in-game name">
+<label for="uid">Free Fire Player UID</label><input id="uid" inputmode="numeric" maxlength="20" required placeholder="Enter your game UID">
+<label for="mode">Choose match type</label><select id="mode" required><option value="">Select a mode</option><option>Solo</option><option>Duo</option><option>Squad</option></select>
+<label for="team">Team name (optional)</label><input id="team" maxlength="30" placeholder="Enter team name if applicable">
+<button class="btn" type="submit">SUBMIT REGISTRATION</button>
+<div id="result" role="status">Preview only: your details were not sent or saved. Online registration needs to be connected by the website owner.</div>
+</form></div></section>
+<section id="rules"><div class="wrap"><div class="heading"><small>PLAY FAIR</small><h2>TOURNAMENT RULES</h2></div><div class="cards">
+<div class="card"><div class="ico">🤝</div><h3>Respect Players</h3><p>Be respectful to all players and organizers.</p></div>
+<div class="card"><div class="ico">🛡️</div><h3>Fair Play</h3><p>No cheating, exploits or unfair play. Follow the game rules.</p></div>
+<div class="card"><div class="ico">📢</div><h3>Follow Updates</h3><p>Wait for the organizer's official match schedule and room details.</p></div>
+</div></div></section>
+</main><footer>© 2026 AN KHANO ESPORTS • Community tournament website. Not affiliated with Garena.</footer>
+<script>
+document.getElementById('regForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('result').style.display='block';});
+</script></body></html>
