@@ -3,7 +3,13 @@ const CACHE = "an-khano-esports-v1";
 self.addEventListener("install", event => {
   event.waitUntil(
     caches.open(CACHE).then(cache =>
-      cache.addAll(["./", "./index.html"])
+      cachecache.addAll([
+  "./",
+  "./index.html",
+  "./manifest.json",
+  "./icon.192.png",
+  "./icon.512.png"
+])
     )
   );
   self.skipWaiting();
