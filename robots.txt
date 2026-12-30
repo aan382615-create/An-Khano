@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aan382615-create.github.io/An-Khano/sitemap.xml
